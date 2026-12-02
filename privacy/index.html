@@ -2,7 +2,7 @@
 <style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1d1d1f;background:#fff}h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:17px}a{color:#8a6a2c}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #ccc;padding:6px 8px;vertical-align:top}nav{margin-bottom:24px}@media (prefers-color-scheme:dark){body{color:#eee;background:#111}a{color:#d4af6e}td,th{border-color:#444}}</style></head>
 <body><nav><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../consumer-health-data-privacy/">Consumer Health Data Privacy</a></nav>
 <h1>Privacy Policy — Rootbramble</h1>
-<p><strong>Last updated:</strong> 25 October 2026</p>
+<p><strong>Last updated:</strong> 2 December 2026</p>
 <hr>
 <h2>1. Who We Are</h2>
 <p><strong>Data Controller:</strong>
@@ -111,6 +111,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <li>Device identifiers (for crash reporting)</li>
 <li>App usage events (for analytics, subject to consent)</li>
 <li>Subscription status</li>
+<li>Technical diagnostics that Google ML Kit, the on-device scanner software, sends to Google (Section 6.3)</li>
 </ul>
 <h3>2.6 Website Email Sign-Up (rootbramble.com)</h3>
 <p>If you sign up for email updates on the Rootbramble website, we collect:</p>
@@ -187,6 +188,10 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <td>Legitimate interest — GDPR Art. 6(1)(f) (only the barcode plus standard network data, see §2.4)</td>
 </tr>
 <tr>
+<td>Scanner diagnostics sent by Google ML Kit (§6.3)</td>
+<td>Legitimate interest — GDPR Art. 6(1)(f) (technical data needed to keep on-device scanning working; never the image, barcode or recognised text)</td>
+</tr>
+<tr>
 <td>Account and app function data</td>
 <td>Contract performance — GDPR Art. 6(1)(b)</td>
 </tr>
@@ -231,6 +236,12 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <p><strong>DPA:</strong> RevenueCat Data Processing Addendum — <a href="https://www.revenuecat.com/dpa">https://www.revenuecat.com/dpa</a></p>
 <p><strong>Transfer basis:</strong> Standard Contractual Clauses (GDPR Art. 46(2)(c))</p>
 <hr>
+<h3>6.3 Google ML Kit (on-device scanning)</h3>
+<p><strong>Services used:</strong> Google&#39;s ML Kit software is built into the app. It reads barcodes and lab-report text on your device when you use a scanner.</p>
+<p><strong>Data processed:</strong> The camera image, the barcode number and the recognised text stay on your device: ML Kit does not send them to Google. ML Kit does send Google technical diagnostics: device information (such as manufacturer, model and OS version), the app&#39;s package name and version, per-installation identifiers, performance metrics (such as processing time), scanner settings (such as image size), and error codes. Google uses this data for diagnostics and usage analytics of ML Kit and states that it does not share it with third parties.</p>
+<p><strong>More information:</strong> Google&#39;s ML Kit data disclosure — <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a> · Google Privacy Policy — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p><strong>Transfer:</strong> Google may process this data in the United States (Section 7).</p>
+<hr>
 <h3>6.4 Feedback by Email (Google / Gmail)</h3>
 <p><strong>Services used:</strong> Receiving feedback you choose to send us. The in-app feedback buttons do not send anything themselves: they open your own email app with a draft addressed to <a href="mailto:feedbackrootbramble@gmail.com">feedbackrootbramble@gmail.com</a>, or, if you attach a screenshot, your device&#39;s share sheet. Nothing is sent until you send it.</p>
 <p><strong>Data processed:</strong> Your email address, your message text, and any screenshot you attach. Our mailbox is hosted by Google (Gmail).</p>
@@ -258,7 +269,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <p><strong>Note:</strong> Anthropic does not use data submitted through its commercial API to train its models.</p>
 <hr>
 <h2>7. International Data Transfers</h2>
-<p>PostHog, Resend, Cloudflare, RevenueCat, Anthropic, and Google (for feedback emails you send us, Section 6.4) transfer data to servers in the United States. These transfers are protected by Standard Contractual Clauses approved under GDPR Article 46(2)(c). Copies of applicable SCCs are available on request at <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
+<p>PostHog, Resend, Cloudflare, RevenueCat, Anthropic, and Google (for feedback emails you send us, Section 6.4) transfer data to servers in the United States. These transfers are protected by Standard Contractual Clauses approved under GDPR Article 46(2)(c). Google also receives the ML Kit scanner diagnostics described in Section 6.3 and may process them in the United States under its own privacy policy. Copies of applicable SCCs are available on request at <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
 <hr>
 <h2>8. Data Retention</h2>
 <table>
