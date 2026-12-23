@@ -2,7 +2,7 @@
 <style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1d1d1f;background:#fff}h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:17px}a{color:#8a6a2c}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #ccc;padding:6px 8px;vertical-align:top}nav{margin-bottom:24px}@media (prefers-color-scheme:dark){body{color:#eee;background:#111}a{color:#d4af6e}td,th{border-color:#444}}</style></head>
 <body><nav><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../consumer-health-data-privacy/">Consumer Health Data Privacy</a></nav><main>
 <h1>Privacy Policy — Rootbramble</h1>
-<p><strong>Last updated:</strong> 2 December 2026</p>
+<p><strong>Last updated:</strong> 23 December 2026</p>
 <hr>
 <h2>1. Who We Are</h2>
 <p><strong>Data Controller:</strong>
@@ -22,14 +22,14 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Name</td>
+<td>Name, photo</td>
 <td>Optional</td>
 <td>Display inside app</td>
 </tr>
 <tr>
 <td>Age</td>
-<td>Optional</td>
-<td>Plan relevance</td>
+<td>Required</td>
+<td>Checking that you are 18 or older; plan relevance</td>
 </tr>
 <tr>
 <td>Weight</td>
@@ -61,10 +61,25 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <td>Core feature</td>
 <td>Progress tracking</td>
 </tr>
+<tr>
+<td>Lab values, typed in or scanned from a report</td>
+<td>Optional</td>
+<td>Your own trends</td>
+</tr>
+<tr>
+<td>Notes, experiments, custom products, supply counts and reminder times</td>
+<td>Optional</td>
+<td>Running those features</td>
+</tr>
+<tr>
+<td>Email address</td>
+<td>Optional</td>
+<td>Sending you a sign-in link (Section 2.8)</td>
+</tr>
 </tbody></table>
 <h3>2.2 Special Category Health Data (GDPR Art. 9)</h3>
-<p>Health conditions, dietary restrictions, and related wellness data constitute <strong>special category data</strong> under GDPR Article 9. We process this data <strong>only with your explicit consent</strong> (Art. 9(2)(a)), obtained via an in-app consent screen before any data is collected.</p>
-<p>You may withdraw consent at any time. Withdrawal does not affect lawfulness of processing before withdrawal.</p>
+<p>Health conditions, dietary restrictions, lab values, notes about supplements, check-ins and related wellness data constitute <strong>special category data</strong> under GDPR Article 9. We process this data <strong>only with your explicit consent</strong> (Art. 9(2)(a)), obtained via an in-app consent screen before any data is collected.</p>
+<p>You may withdraw consent at any time in Profile → Withdraw health data consent. Withdrawing deletes your health conditions, medication flags, goals, height, weight, lab values, notes, wellbeing check-ins, supplement plans and logs, supply counts, item reminders, custom products and experiments from the App. Dietary restrictions stay, so foods you avoid are still filtered out; you can remove them yourself in Profile before you withdraw, or delete all data. Withdrawal does not affect lawfulness of processing before withdrawal.</p>
 <h3>2.3 Device Health Data (Apple HealthKit / Google Health Connect)</h3>
 <p>If you choose to connect Rootbramble to Apple Health (iOS) or Google Health Connect (Android), we read the following data types from those platforms:</p>
 <table tabindex="0">
@@ -82,10 +97,6 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <td>Step count</td>
 <td>Activity context for your wellness plan</td>
 </tr>
-<tr>
-<td>Resting heart rate</td>
-<td>Biometric context for your wellness plan</td>
-</tr>
 </tbody></table>
 <p><strong>Important rules governing this data:</strong></p>
 <ul>
@@ -96,7 +107,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <li>You may revoke access at any time via iOS Settings → Privacy &amp; Security → Health → Rootbramble, or Android Settings → Health Connect → App permissions → Rootbramble.</li>
 </ul>
 <p><strong>Apple HealthKit:</strong> Under Apple&#39;s developer policies, data obtained through HealthKit may not be used for advertising, sold to third parties, or disclosed to data brokers. Rootbramble complies with these restrictions in full.</p>
-<p>Sleep, steps, and heart rate data obtained from health platforms constitute <strong>special category data</strong> under GDPR Article 9. We process this data under your explicit consent (Art. 9(2)(a)), obtained via the in-app Health Permissions prompt before any data is accessed.</p>
+<p>Sleep and step data obtained from health platforms constitute <strong>special category data</strong> under GDPR Article 9. We process this data under your explicit consent (Art. 9(2)(a)), obtained via the in-app Health Permissions prompt before any data is accessed.</p>
 <h3>2.4 Barcode Scan Data (Open Food Facts)</h3>
 <p>When you use the barcode scanner to add a custom supplement, your device sends the scanned barcode number to the <strong>Open Food Facts</strong> public API (<code>world.openfoodfacts.org</code>) to retrieve product information.</p>
 <ul>
@@ -105,7 +116,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <li>Open Food Facts is an open-source, non-profit product database (openfoodfacts.org). Only the barcode number is sent, together with the technical data every internet request carries (such as your IP address and device/app information), which Open Food Facts handles under its own privacy policy.</li>
 <li>Rootbramble is not affiliated with Open Food Facts. The Open Food Facts database is provided under the Open Database License (ODbL) 1.0, with individual product records under the Database Contents License (DbCL) 1.0; product images use Creative Commons Attribution ShareAlike (CC BY-SA). See <a href="https://world.openfoodfacts.org/terms-of-use">openfoodfacts.org/terms-of-use</a>.</li>
 </ul>
-<p><strong>Rootbramble&#39;s own crowdsourced barcode database:</strong> If a scanned barcode isn&#39;t found in Open Food Facts or our built-in catalog, your device also checks Rootbramble&#39;s own barcode database, hosted on our Cloudflare Worker/D1 database, and — if that lookup also fails — automatically submits the barcode number and the product name you typed in so another user&#39;s future scan of the same product can resolve it. This submission is tied to a per-install identifier (Section 6.6) and Cloudflare logs the submitting IP address for rate-limiting. We do not currently auto-delete these submissions; you can request deletion at any time (Section 8).</p>
+<p><strong>Rootbramble&#39;s own crowdsourced barcode database:</strong> If a scanned barcode isn&#39;t in our built-in catalog, your device can also look it up in Rootbramble&#39;s own barcode database, hosted on our Cloudflare Worker/D1 database. This works only on devices that already have an install token (Section 6.6); others do not contact our database. Nothing is added to that database unless you tap &quot;Report this product to Rootbramble&quot;. A report contains the barcode number and the product name Open Food Facts returned, if any, so that another user&#39;s scan of the same product can be recognised. The button also opens your own email app with a draft to us that contains the barcode and product name; it is sent only if you send it (Section 6.4). Lookups and reports carry the install token, and your IP address is used to limit abuse. The link between your install and a barcode you reported is deleted after 90 days. A report we have not approved is deleted one year after the product was last reported. A product we approve stays in our product list; the 90-day limit on the link to your install is the same. You can ask us to delete a report earlier (Section 9).</p>
 <h3>2.5 Technical Data</h3>
 <ul>
 <li>Device identifiers (for crash reporting)</li>
@@ -154,13 +165,17 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 </tbody></table>
 <p>This request is proxied through a Cloudflare Worker we operate — Cloudflare relays it but does not store it (see Section 6.6). Anthropic processes the request to generate the response and does not use API data to train its models. The structured fields listed above do not include your disclosed health conditions, medications, or dietary restrictions (Section 2.2); however, if you type that information into a free-text question to the coach, it is sent as-is and is not filtered out. See Section 6.7 for details on Anthropic as a processor.</p>
 <p><strong>Separate consent for this sharing:</strong> Sharing your ritual/wellness data with Anthropic requires its own dedicated, revocable consent — distinct from the general health-data consent in Section 2.2 and from analytics consent. You are shown exactly what will be sent and to whom before it happens, and nothing is shared until you agree; you can review or withdraw this consent anytime in Profile → AI Insight &amp; Coach. Without it, the weekly insight still works from an on-device summary that never leaves your phone; the coach&#39;s free-text Q&amp;A requires this consent to function at all, since it has no non-AI equivalent. See our <a href="../consumer-health-data-privacy/">Consumer Health Data Privacy Policy</a> for the Washington My Health My Data Act-specific disclosures governing this sharing.</p>
+<h3>2.8 Sign-In Email</h3>
+<p>If you ask the App for a sign-in link, we receive your email address and send the link to it. We use the address only for that. The link works once and expires after 15 minutes. Signing in does not upload your health data or your plan.</p>
+<h3>2.9 Paired Watch</h3>
+<p>If you use the Rootbramble watch app, your phone sends it today&#39;s supplements, your score and your check-ins, and the watch sends back the check-ins you make there. This goes directly between your own devices through the phone&#39;s system. We do not receive it.</p>
 <hr>
 <h2>3. How We Collect Data</h2>
 <ul>
 <li><strong>Directly from you:</strong> through onboarding screens and daily check-ins, including lab values you type in or capture by scanning a lab report (processed on-device, and we do not transmit the image or recognized text — see the <a href="../consumer-health-data-privacy/">Consumer Health Data Privacy Policy</a> §2 for how scanning works)</li>
 <li><strong>From your device health platform:</strong> Apple Health or Google Health Connect (only if you grant permission; optional)</li>
 <li><strong>From Open Food Facts API:</strong> product name, brand, and nutrition/ingredient data via barcode lookup (only when you use the barcode scanner; barcode number transmitted transiently)</li>
-<li><strong>From our own barcode database:</strong> the barcode number and product name, when Open Food Facts and our built-in catalog both fail to resolve a scan (Section 2.4)</li>
+<li><strong>From our own barcode database:</strong> product details for a barcode you scan that is not in our built-in catalog (Section 2.4)</li>
 <li><strong>From the Rootbramble website:</strong> email address, if you sign up for updates at rootbramble.com (Section 2.6)</li>
 <li><strong>From the AI insight/coach feature:</strong> ritual and adherence data, wellness goals, and any question you ask, only when you open the weekly insight or ask the coach a question (Section 2.7)</li>
 <li><strong>From the website AI assistant:</strong> any question you type into the rootbramble.com chat assistant, only when you use it (Section 2.6)</li>
@@ -192,6 +207,18 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <td>Legitimate interest — GDPR Art. 6(1)(f) (technical data needed to keep on-device scanning working; never the image, barcode or recognised text)</td>
 </tr>
 <tr>
+<td>Barcode lookup and reports in our own barcode database (§2.4)</td>
+<td>Legitimate interest — GDPR Art. 6(1)(f) (naming the product you scanned and improving our product list). Where a barcode says something about your health, explicit consent — Art. 9(2)(a)</td>
+</tr>
+<tr>
+<td>Feedback you email us (§6.4)</td>
+<td>Legitimate interest — GDPR Art. 6(1)(f) (answering you and fixing the problem)</td>
+</tr>
+<tr>
+<td>Sign-in email address (§2.8)</td>
+<td>Contract performance — GDPR Art. 6(1)(b)</td>
+</tr>
+<tr>
 <td>Account and app function data</td>
 <td>Contract performance — GDPR Art. 6(1)(b)</td>
 </tr>
@@ -215,11 +242,11 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <hr>
 <h2>5. Where Data Is Stored</h2>
 <h3>5.1 Local Device Storage</h3>
-<p>Personal and health data is stored locally on your device using an encrypted SQLite database (Drift) and, for lab entries, supplement notes, and cached AI-derived insights, your device&#39;s secure hardware-backed storage (iOS Keychain / Android Keystore). Local data never leaves your device — there is currently no cloud or cross-device sync of any kind, for any subscription tier.</p>
+<p>Personal and health data is stored locally on your device using an encrypted SQLite database (Drift) and, for lab entries, supplement notes, and cached AI-derived insights, your device&#39;s secure hardware-backed storage (iOS Keychain / Android Keystore). Supply counts, reminder times, scanned product details and today&#39;s totals for the home screen widget are kept in ordinary app settings, which we do not encrypt separately. There is currently no cloud sync, for any subscription tier. Local data stays on your phone and, if you use it, your paired watch (Section 2.9). What does leave your devices is described in Sections 2 and 6, and includes anything you choose to export, share or email.</p>
 <h3>5.2 Cloud Storage</h3>
 <p>Cross-device sync is not yet available. This section will be updated, and users notified, before any such feature ships.</p>
-<h3>5.3 Website Mailing List (Cloudflare D1)</h3>
-<p>Email addresses and subscription status from the website sign-up (Section 2.6) are stored in <strong>Cloudflare D1</strong>, a database operated by Cloudflare, Inc., accessed only by a Cloudflare Worker we operate. This store is separate from your in-app account and is never merged with your health or wellness-plan data.</p>
+<h3>5.3 Email Addresses (Cloudflare D1)</h3>
+<p>Email addresses and subscription status from the website sign-up (Section 2.6) are stored in <strong>Cloudflare D1</strong>, a database operated by Cloudflare, Inc., accessed only by a Cloudflare Worker we operate. This store is separate from your in-app account and is never merged with your health or wellness-plan data. The address you enter for a sign-in link (Section 2.8) is stored in the same database service, in its own table.</p>
 <hr>
 <h2>6. Data Processors</h2>
 <p>We share data with the following third-party processors under Data Processing Agreements (DPAs):</p>
@@ -250,14 +277,14 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <p><strong>Important:</strong> Feedback is not for health-related queries. Do not include health conditions, medication names, or other sensitive health details in your message, and check that a screenshot does not show them.</p>
 <hr>
 <h3>6.5 Resend</h3>
-<p><strong>Services used:</strong> Delivery of the website mailing list&#39;s confirmation and wellness-tips emails (Section 2.6)</p>
+<p><strong>Services used:</strong> Delivery of sign-in links (Section 2.8) and of the website mailing list&#39;s confirmation and wellness-tips emails (Section 2.6)</p>
 <p><strong>Data processed:</strong> Email address, delivery/bounce/complaint status</p>
 <p><strong>DPA:</strong> Resend Data Processing Agreement — <a href="https://resend.com/legal/dpa">https://resend.com/legal/dpa</a></p>
 <p><strong>Transfer basis:</strong> Standard Contractual Clauses (GDPR Art. 46(2)(c))</p>
 <hr>
 <h3>6.6 Cloudflare</h3>
-<p><strong>Services used:</strong> D1 database and Workers hosting for the website mailing list, the site AI assistant, and the in-app AI insight/coach feature (Section 2.7)</p>
-<p><strong>Data processed:</strong> Email address and subscription status (mailing list, stored in D1). For the in-app AI insight/coach feature, your ritual, goal, and question data (Section 2.7) is relayed in transit through our Cloudflare Worker to Anthropic — it is not stored by Cloudflare. For the website AI assistant (Section 2.6), your question, prior chat messages, and your IP address (used only for rate-limiting, not stored) pass through our Cloudflare Worker to Anthropic in the same way. For unresolved barcode scans (Section 2.4), the barcode number, submitted product name, submission count, and timestamp are stored in D1 indefinitely, and the submitting IP address is logged for rate-limiting. On first use of the AI insight/coach or barcode-database features, the app registers a per-install token with our Worker (a one-way hash of it is stored, never the raw token); this token has no other identifying data attached to it and exists solely to apply the daily usage limits described in Sections 2.4 and 2.7 and to let you revoke that install&#39;s access from Settings → Delete My Data. See Section 8 for its retention window.</p>
+<p><strong>Services used:</strong> D1 database and Workers hosting for the website mailing list, sign-in links (Section 2.8), the barcode database (Section 2.4), the site AI assistant, and the in-app AI insight/coach feature (Section 2.7)</p>
+<p><strong>Data processed:</strong> Email address and subscription status (mailing list, stored in D1). For the in-app AI insight/coach feature, your ritual, goal, and question data (Section 2.7) is relayed in transit through our Cloudflare Worker to Anthropic — it is not stored by Cloudflare. For the website AI assistant (Section 2.6), your question, prior chat messages, and your IP address (used only for rate-limiting, not stored) pass through our Cloudflare Worker to Anthropic in the same way. For sign-in links, your email address and the time of the request are stored in D1. For products you report (Section 2.4), the barcode number, product name, number of reports and the times are stored in D1 for as long as Section 8 says, and your IP address is used to limit abuse. Some installs have a per-install token from an earlier version; the current version does not create new ones. Our Worker stores a one-way hash of the token, never the raw token, with the times it was created and last used and, for subscribers, the random RevenueCat identifier of the purchase and when the subscription was checked and ends. We use it to apply the daily usage limits for the barcode database and the AI features, to check the subscription, and to let you revoke that install&#39;s access from Profile → Delete account &amp; all data. See Section 8 for its retention window.</p>
 <p><strong>DPA:</strong> Cloudflare Customer DPA — <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">https://www.cloudflare.com/cloudflare-customer-dpa/</a></p>
 <p><strong>Transfer basis:</strong> Standard Contractual Clauses (GDPR Art. 46(2)(c))</p>
 <hr>
@@ -281,7 +308,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 </thead>
 <tbody><tr>
 <td>Local device data (Drift SQLite database)</td>
-<td>Deleted automatically by your device&#39;s OS when you uninstall the app, or sooner if you delete your data in-app</td>
+<td>Kept until you change it, withdraw consent (Section 2.2) or delete it. Your device&#39;s OS also removes it when you uninstall the app</td>
 </tr>
 <tr>
 <td>Local secure storage (iOS Keychain / Android Keystore — lab results, supplement notes, cached AI insights)</td>
@@ -290,6 +317,18 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <tr>
 <td>PostHog analytics events</td>
 <td>1 year from collection</td>
+</tr>
+<tr>
+<td>Sign-in email address (Cloudflare D1)</td>
+<td>Can be deleted once it is 24 hours old, normally at the next daily cleanup, so within 48 hours</td>
+</tr>
+<tr>
+<td>Barcode you reported (Cloudflare D1)</td>
+<td>Link to your install: 90 days. Report we have not approved: one year after the product was last reported. Approved product: stays in our product list; the link to your install is still deleted after 90 days</td>
+</tr>
+<tr>
+<td>Feedback emails</td>
+<td>As long as needed to act on them (Section 6.4)</td>
 </tr>
 <tr>
 <td>Subscription transaction records</td>
@@ -305,7 +344,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 </tr>
 <tr>
 <td>Per-install token hash (AI insight/coach and barcode-database rate limiting, Section 6.6)</td>
-<td>180 days from last use if never revoked; 30 days after you revoke it (Settings → Delete My Data)</td>
+<td>180 days from last use if never revoked; 30 days after you revoke it (Profile → Delete account &amp; all data)</td>
 </tr>
 </tbody></table>
 <hr>
@@ -313,17 +352,17 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <p>If you are in the EEA, UK, or Switzerland, you have the following rights:</p>
 <p><strong>Art. 15 — Right of access:</strong> Request a copy of your personal data.</p>
 <p><strong>Art. 16 — Right to rectification:</strong> Correct inaccurate data.</p>
-<p><strong>Art. 17 — Right to erasure (&quot;right to be forgotten&quot;):</strong> Request deletion of your data. Local data: delete within the app (Settings → Delete My Data). Cloud data: submit a request to <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> — completed within 30 days.</p>
+<p><strong>Art. 17 — Right to erasure (&quot;right to be forgotten&quot;):</strong> Request deletion of your data. Local data: delete within the app (Profile → Delete account &amp; all data). Cloud data: submit a request to <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> — completed within 30 days.</p>
 <p><strong>Art. 18 — Right to restriction:</strong> Request that we restrict processing.</p>
-<p><strong>Art. 20 — Right to data portability:</strong> Request your data in a machine-readable format (CSV export available in Settings).</p>
+<p><strong>Art. 20 — Right to data portability:</strong> Request your data in a machine-readable format (Profile → Export my data).</p>
 <p><strong>Art. 21 — Right to object:</strong> Object to processing based on legitimate interests.</p>
-<p><strong>Art. 22 — Automated decision-making:</strong> Your wellness plan is generated algorithmically. You can override plan items manually. No decisions with significant legal effect are made automatically.</p>
+<p><strong>Art. 22 — Automated decision-making:</strong> Your wellness plan is generated algorithmically. It leaves out items that conflict with a condition you entered; you can change your profile, remove items or add your own products. No decisions with significant legal effect are made automatically.</p>
 <p>To exercise any right, email <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>. We will respond within 30 days.</p>
 <hr>
 <h2>9A. Your Rights Under California Law (CCPA/CPRA)</h2>
 <p>If you are a California resident, you have the following rights under the California Consumer Privacy Act as amended by the California Privacy Rights Act (CCPA/CPRA):</p>
 <p><strong>Right to Know:</strong> Request the categories and specific pieces of personal information we have collected about you, the sources it came from, the purpose for collecting it, and the categories of third parties we&#39;ve shared it with.</p>
-<p><strong>Right to Delete:</strong> Request deletion of your personal information, subject to certain legal exceptions. Local data: delete within the app (Settings → Delete My Data). Data held by our processors: submit a request to <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
+<p><strong>Right to Delete:</strong> Request deletion of your personal information, subject to certain legal exceptions. Local data: delete within the app (Profile → Delete account &amp; all data). Data held by our processors: submit a request to <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
 <p><strong>Right to Correct:</strong> Request correction of inaccurate personal information we hold about you.</p>
 <p><strong>Right to Opt-Out of Sale or Sharing:</strong> <strong>We do not sell your personal information, and we do not &quot;share&quot; it for cross-context behavioural advertising</strong> as defined by the CPRA. There is no advertising or ad-tech integration in Rootbramble. Because we do not sell or share, there is no &quot;Do Not Sell or Share My Personal Information&quot; link to provide — this section itself serves as that disclosure.</p>
 <p><strong>Right to Limit Use of Sensitive Personal Information:</strong> Your health conditions, dietary restrictions, and wellness data constitute &quot;sensitive personal information&quot; under the CPRA. We use this data only to provide the app&#39;s core functionality (plan generation, contraindication filtering) as disclosed in Section 2 — never for advertising, profiling for marketing purposes, or inferring characteristics about you beyond what you directly provide. You may request that we limit use of sensitive personal information to what is strictly necessary by emailing <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
@@ -332,8 +371,8 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 <p>To exercise any right under this section, email <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>. We will verify your identity before fulfilling the request and respond within the timeframe required by law (generally 45 days, extendable once by another 45 days with notice).</p>
 <hr>
 <h2>10. Children&#39;s Privacy</h2>
-<p>Rootbramble requires users to be <strong>13 years or older</strong>. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided us data, contact <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> and we will delete it promptly.</p>
-<p>In EEA countries that set a higher age for consenting to online services on your own (up to 16 under GDPR Article 8), a user below that age is asked during sign-up to confirm that a parent or guardian agrees before any health information is entered; we record when that confirmation was given. We do not verify it independently. A parent or guardian can ask us to delete the data at any time via <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
+<p>Rootbramble is only for people who are <strong>18 years or older</strong>. The App asks for your age before it collects anything else, and someone who gives an age under 18 cannot continue; that answer is not stored. We do not verify the age you give. We do not knowingly collect personal data from anyone under 18. If you believe a child has used the App, contact <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> and we will delete any data we hold.</p>
+<p>Earlier versions of the App allowed users from 13. If a profile saved by an earlier version has an age under 18, the App is closed for that profile. The data stays on the device until the user, or a parent or guardian, exports or deletes it from the screen that is shown.</p>
 <hr>
 <h2>11. FTC Health Breach Notification Rule</h2>
 <p>For users in the United States, we comply with the Federal Trade Commission Health Breach Notification Rule. In the event of a security breach involving your health data, we will:</p>
@@ -354,7 +393,7 @@ Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a></p>
 </ul>
 <hr>
 <h2>13. Changes to This Policy</h2>
-<p>We will notify you of material changes via in-app notification. For changes to how we use your health data specifically, the App will block further use until you affirmatively re-accept the revised policy — you will see this the next time you open the app after the change ships, not on a 30-day delay. For other changes, continued use after the in-app notice constitutes acceptance.</p>
+<p>We will notify you of material changes via in-app notification. For changes to how we use your health data specifically, the phone app asks you to accept the revised policy before you can continue. You will see this the next time you open the app after the change ships, not on a 30-day delay. Until you answer, check-ins you make on a paired watch or by voice are still saved on your phone under the consent you gave earlier, unless you have withdrawn it. For other changes, continued use after the in-app notice constitutes acceptance.</p>
 <hr>
 <h2>14. Supervisory Authorities</h2>
 <p>You have the right to lodge a complaint with your national supervisory authority:</p>

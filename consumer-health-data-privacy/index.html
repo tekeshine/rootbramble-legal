@@ -2,8 +2,8 @@
 <style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1d1d1f;background:#fff}h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:17px}a{color:#8a6a2c}table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #ccc;padding:6px 8px;vertical-align:top}nav{margin-bottom:24px}@media (prefers-color-scheme:dark){body{color:#eee;background:#111}a{color:#d4af6e}td,th{border-color:#444}}</style></head>
 <body><nav><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../consumer-health-data-privacy/">Consumer Health Data Privacy</a></nav><main>
 <h1>Consumer Health Data Privacy Policy — Rootbramble</h1>
-<p><strong>Last updated:</strong> 2 December 2026</p>
-<p>This is a standalone policy required under Washington State&#39;s My Health My Data Act (RCW 19.373) and equivalent consumer health data laws. It applies specifically to Consumer Health Data as defined by that law. It does not contain marketing content and is not combined with our general Privacy Policy, which covers all other categories of data — see <a href="../privacy/">PRIVACY_POLICY.md</a> for the full picture of how Rootbramble handles personal data generally.</p>
+<p><strong>Effective date and last updated:</strong> 23 December 2026</p>
+<p>This is a standalone policy required under Washington State&#39;s My Health My Data Act (RCW 19.373), Nevada&#39;s consumer health data law (NRS 603A.400 to 603A.550) and equivalent consumer health data laws. It applies specifically to Consumer Health Data as defined by those laws. It does not contain marketing content and is not combined with our general Privacy Policy, which covers all other categories of data — see <a href="../privacy/">PRIVACY_POLICY.md</a> for the full picture of how Rootbramble handles personal data generally.</p>
 <hr>
 <h2>1. Who We Are</h2>
 <p>Data controller: Thor Kenneth / Tekeshine, Norway. Contact: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>.</p>
@@ -39,13 +39,28 @@
 </tr>
 <tr>
 <td>Device health data</td>
-<td>Sleep hours, step count, resting heart rate</td>
+<td>Sleep hours, step count</td>
 <td>Apple HealthKit / Google Health Connect, only if you connect it (optional)</td>
 </tr>
 <tr>
 <td>Lab/biomarker values</td>
 <td>Self-entered values such as vitamin D, ferritin, entered by hand or by photographing/selecting a lab report for on-device text recognition</td>
 <td>Directly from you, optional feature</td>
+</tr>
+<tr>
+<td>Goals and body measurements</td>
+<td>Wellness goals you pick, height, weight</td>
+<td>Directly from you, optional</td>
+</tr>
+<tr>
+<td>Supplement plans and products</td>
+<td>Your current and saved plans, schedules and reminders, supply and refill counts, custom products you add, barcodes you scan</td>
+<td>Directly from you, or calculated by the app from your entries</td>
+</tr>
+<tr>
+<td>Notes and experiments</td>
+<td>Personal notes you write about a supplement; start date, length and before/after wellbeing averages of an experiment you start</td>
+<td>Directly from you, optional features</td>
 </tr>
 <tr>
 <td>Derived wellness inferences</td>
@@ -61,12 +76,40 @@
 <li>Generate and filter your personalised wellness plan, excluding items contraindicated by your disclosed conditions or medications</li>
 <li>Power your daily check-in, streak, and progress tracking features</li>
 <li>Generate your weekly ritual insight and answer questions you ask the in-app coach, when you actively use those optional features</li>
+<li>Look up a product when you scan its barcode, and improve our shared product list with products you choose to report</li>
+<li>Count how the app is used, if you separately agree to usage statistics</li>
 <li>Respond to a data-subject rights request, or comply with a legal obligation</li>
 </ul>
+<p><strong>How it is processed:</strong> the app stores your health records and does its calculations on your own devices: your phone and, if you use one, your paired watch. In the current version our servers do not receive your conditions, medications, lab values, wellbeing scores, notes, goals, measurements, plans or logs, so we cannot see them. Three things can leave your devices: the limited usage events and the barcode lookups described in Section 4, and anything you send yourself, such as an export, a backup file or an email to us.</p>
 <p>We do <strong>not</strong> use consumer health data for advertising, for cross-context behavioural profiling, or to make inferences about you beyond what is directly relevant to the purposes above.</p>
 <hr>
 <h2>4. Categories of Third Parties We Share Consumer Health Data With</h2>
-<p><strong>Current version:</strong> the in-app AI insight and coach are switched off, so Rootbramble does not share consumer health data with anyone; it stays on your device. The table below applies only if a future version turns the feature on, and only after your separate consent.</p>
+<p><strong>Current version.</strong> Your health records stay on your devices. The limited data below does leave the app, and some of it can say something about your wellness habits:</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>Third party</th>
+<th>What is shared</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PostHog (usage statistics, EU servers; see <a href="https://posthog.com/privacy">https://posthog.com/privacy</a>)</td>
+<td>Usage events with a random identifier, such as finishing setup or opening the subscription screen. Never a check-in, experiment, supplement, condition, score or value</td>
+<td>Only if you separately agree to usage statistics. You can turn this off at any time in Profile</td>
+</tr>
+<tr>
+<td>Open Food Facts (product database; see <a href="https://world.openfoodfacts.org/privacy">https://world.openfoodfacts.org/privacy</a>)</td>
+<td>The barcode number, with the technical data every internet request carries, such as your IP address</td>
+<td>Only when you scan a product barcode</td>
+</tr>
+<tr>
+<td>Cloudflare (runs our own barcode database; see <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>)</td>
+<td>To look it up: the barcode number, a random install token and your IP address. If you report the product: also the product name Open Food Facts returned, if any</td>
+<td>Lookup: only when you scan a product that is not in the app&#39;s own catalogue. Report: only when you tap &quot;Report this product to Rootbramble&quot;. Both only on devices that already have an install token. The button also opens an email draft to us, which is sent only if you send it</td>
+</tr>
+</tbody></table>
+<p><strong>If AI features are turned on later.</strong> The in-app AI insight and coach are switched off. The table below applies only if a future version turns them on, and only after your separate consent.</p>
 <table tabindex="0">
 <thead>
 <tr>
@@ -86,34 +129,57 @@
 <td>Same as above</td>
 </tr>
 </tbody></table>
-<p>We do <strong>not</strong> share consumer health data with data brokers, advertisers, or any party for cross-context behavioural advertising. Device health data (HealthKit/Health Connect) and disclosed health conditions/dietary restrictions are <strong>not</strong> included in the structured data sent to Anthropic — only the free-text coach question is unfiltered, and only if you choose to type health-related detail into it. Barcode lookups (Open Food Facts) and analytics events (PostHog) do not contain consumer health data as defined by this policy.</p>
+<p>We do <strong>not</strong> share consumer health data with data brokers, advertisers, or any party for cross-context behavioural advertising. Device health data (HealthKit/Health Connect) and disclosed health conditions/dietary restrictions are <strong>not</strong> included in the structured data sent to Anthropic — only the free-text coach question is unfiltered, and only if you choose to type health-related detail into it.</p>
+<p>No third party collects your consumer health data over time and across different websites or online services when you use Rootbramble.</p>
 <hr>
 <h2>5. Consent</h2>
-<p>We do not collect, process, or share consumer health data without your consent, obtained through an in-app screen before that data is collected, separate from your acceptance of the Terms of Use. You may withdraw consent at any time — see Section 6.</p>
+<p>We ask for your consent on an in-app screen, separate from your acceptance of the Terms of Use, before the app saves any of the health data in Section 2. If you pick a wellness goal on the welcome screen, it is kept only in the phone&#39;s working memory until you agree. Usage statistics have their own, separate consent. A barcode lookup happens only when you choose to scan a product, and a product is reported to us only when you tap the report button. You may withdraw consent at any time in Profile → Withdraw health data consent. Withdrawing permanently deletes your health conditions, medication flags, goals, height, weight, lab values, notes, wellbeing check-ins, supplement plans and logs, supply counts, item reminders, custom products and experiments from the app. Dietary restrictions stay, so foods you avoid are still filtered out; you can remove them yourself in Profile before you withdraw, or delete all data. Afterwards the app asks for consent again before you can enter new health data. Withdrawing does not switch off usage statistics, which have their own switch in Profile, and does not reach files you have already exported or shared.</p>
 <p><strong>Sharing with the AI insight/coach feature specifically</strong> requires a dedicated, revocable opt-in — distinct from the general health-data consent above and from analytics consent, consistent with the higher bar this law sets for consent to <em>sharing</em> as opposed to <em>collection</em>. The first time you would see an AI-generated insight or ask the in-app coach a question, you are shown exactly what is sent and to whom, and nothing is shared until you agree. You can review or withdraw this consent at any time in Profile → AI Insight &amp; Coach. Without this consent, the weekly insight still works using an on-device summary that is never sent anywhere; only the coach&#39;s free-text Q&amp;A requires it to function at all.</p>
 <hr>
 <h2>6. Your Rights</h2>
 <p>You have the right to:</p>
 <ul>
 <li><strong>Confirm</strong> whether we are processing your consumer health data</li>
-<li><strong>Access</strong> the consumer health data we hold about you</li>
+<li><strong>Access</strong> the consumer health data we hold about you, including a list of all third parties we have shared it with and how to contact them</li>
+<li><strong>Review and correct</strong> it: you can see and change what you entered in the app at any time, or email us</li>
+<li><strong>Stop</strong> further collection or sharing</li>
 <li><strong>Withdraw consent</strong> to its collection or sharing at any time, without affecting the lawfulness of processing before withdrawal</li>
-<li><strong>Delete</strong> your consumer health data — locally stored data can be deleted directly in the app (Settings → Delete My Data); data held by a processor (see Section 4) can be deleted by request</li>
+<li><strong>Delete</strong> your consumer health data — locally stored data can be deleted directly in the app (Profile → Delete account &amp; all data); data held by a processor (see Section 4) can be deleted by request</li>
 </ul>
-<p>To exercise any of these rights, email <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>. We will respond within 45 days. We will not discriminate against you for exercising any right under this policy.</p>
-<p><strong>Appeals:</strong> If we decline your request in whole or in part, we will explain why in our response. You may appeal that decision by replying to the same email within 45 days of our response. We will respond to your appeal within 45 days of receiving it. If we uphold the original decision, we will explain why and provide <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> as a contact for any further complaint you wish to submit to your state attorney general or applicable regulator.</p>
+<p><strong>How to make a request:</strong> email <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>. We may ask for information we reasonably need to confirm that the request comes from you. Because your health data is stored only on your device, the quickest way to see, export or delete it is in the app itself (Profile → Export my data, or Delete account &amp; all data).</p>
+<p><strong>When we answer:</strong></p>
+<ul>
+<li>We respond without undue delay, and no later than 45 days after we receive your request. If a request is complex, or you have sent several, we may extend this once by up to 45 more days. We will tell you why within the first 45 days.</li>
+<li>If you ask us to delete your data, we delete what we hold, and tell anyone we shared it with to delete it, within 30 days of confirming your identity.</li>
+<li>Requests are free at least twice a year. After that they are still free unless they are clearly unfounded, excessive or repetitive. In that case we may charge a reasonable fee. Under Washington law we may instead decline such a request; we do not decline requests for that reason under Nevada law.</li>
+</ul>
+<p>We will not discriminate against you for exercising any right under this policy.</p>
+<p><strong>Appeals:</strong> If we decline your request in whole or in part, we will explain why in our response. You may appeal by replying to that email, or by writing to <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a> with the subject &quot;Appeal&quot;, within a reasonable time after our response. We will answer your appeal in writing within 45 days of receiving it, saying what we did or did not do and why.</p>
+<p>If we turn down your appeal, you can complain to your state attorney general:</p>
+<ul>
+<li><strong>Nevada:</strong> Office of the Attorney General, 100 North Carson Street, Carson City, NV 89701. Phone 775-684-1100. Complaint form: <a href="https://www.ag.nv.gov/complaints-faqs/">https://www.ag.nv.gov/complaints-faqs/</a></li>
+<li><strong>Washington:</strong> Washington State Office of the Attorney General. Complaint form: <a href="https://www.atg.wa.gov/file-complaint">https://www.atg.wa.gov/file-complaint</a></li>
+<li><strong>Other states:</strong> your own state attorney general&#39;s office</li>
+</ul>
 <hr>
 <h2>7. No Sale of Consumer Health Data</h2>
 <p>We do not sell consumer health data, and we will not do so in the future without first obtaining your valid, specific, written authorization as required by law, separate from and in addition to the consent described above.</p>
 <hr>
 <h2>8. Geofencing</h2>
-<p>We do not, and will not, implement geofencing (as defined by RCW 19.373) around any healthcare facility for the purpose of identifying, tracking, collecting data from, or sending notifications to consumers regarding their consumer health data or their receipt of health care services.</p>
+<p>We do not, and will not, implement geofencing (as defined by RCW 19.373 and NRS 603A.540) around any healthcare facility for the purpose of identifying, tracking, collecting data from, or sending notifications to consumers regarding their consumer health data or their receipt of health care services.</p>
 <hr>
 <h2>9. Data Retention</h2>
-<p>Consumer health data you enter is stored locally on your device, either in our app database or, for lab results and supplement notes, in your device&#39;s secure Keychain/Keystore. Database contents are removed automatically when you uninstall the app. Keychain/Keystore-backed data is <strong>not</strong> automatically removed by uninstalling the app — this is a platform behavior outside our control — but is cleared when you delete your data in-app, or automatically purged the next time Rootbramble is freshly installed on that device. See Section 8 of the general <a href="../privacy/">Privacy Policy</a> for full retention details across all data categories.</p>
+<p>Consumer health data you enter is stored locally on your device until you change it, withdraw consent or delete your data:</p>
+<ul>
+<li><strong>Encrypted app database:</strong> conditions, restrictions, goals, measurements, plans, custom products, check-ins and experiments. Removed when you uninstall the app.</li>
+<li><strong>Secure storage (iOS Keychain, Android Keystore):</strong> lab results and supplement notes. On Android these are normally removed when you uninstall the app. On iPhone they can survive an uninstall; they are then removed the next time Rootbramble is freshly installed on that device.</li>
+<li><strong>Ordinary app settings, not separately encrypted by us:</strong> supply counts, reminder times, scanned product details and today&#39;s totals for the home screen widget. Removed when you uninstall the app.</li>
+<li><strong>Temporary files:</strong> exports are deleted after sharing, but Android can keep a copy in the app&#39;s cache until the next share. The last encrypted backup file stays in the app&#39;s temporary folder until the next backup. Both are cleared when you withdraw consent or delete your data.</li>
+</ul>
+<p>Outside your device: PostHog keeps usage events for one year. In our barcode database, the link between an install token and a barcode is deleted after 90 days; a report we have not approved is deleted one year after the product was last reported. A product we approve stays in our product list; the link to the install token is still deleted after 90 days. See Section 8 of the general <a href="../privacy/">Privacy Policy</a> for full retention details across all data categories.</p>
 <hr>
 <h2>10. Changes to This Policy</h2>
-<p>We will notify you of material changes to this policy via in-app notification, and the App will block further use until you affirmatively re-accept the revised policy — you will see this the next time you open the app after the change ships, not on a 30-day delay.</p>
+<p>We will notify you of material changes to this policy via in-app notification, and the phone app will ask you to accept the revised policy before you can continue — you will see this the next time you open the app after the change ships, not on a 30-day delay. Until you answer, check-ins you make on a paired watch or by voice are still saved on your phone under the consent you gave earlier, unless you have withdrawn it.</p>
 <hr>
 <h2>11. Contact</h2>
 <p>Email: <a href="mailto:tekeshine@gmail.com">tekeshine@gmail.com</a>
